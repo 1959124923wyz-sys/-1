@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-02",
   "items": [
     {
       "id": "620cbf79521414",
@@ -2796,31 +2796,6 @@
       "score": 21,
       "outbound": true,
       "outbound_action": "海外交流机会",
-      "low_barrier": false,
-      "barrier_note": "",
-      "community_entry": false,
-      "entry_note": ""
-    },
-    {
-      "id": "ed7225aaaf21ea",
-      "title": "艋舺龍山寺--板橋文化廣場 - Lungshan艋舺龍山寺--板橋文化廣場 - lungshan.org.tw艋舺龍山寺--板橋文化廣場 - Lungshan艋舺龍山寺--板橋文化廣場 - Lungshan艋舺龍山寺--板橋文化廣場 - lungshan.org.tw艋舺龍山寺--板橋文化廣場 - lungshan.org.tw艋舺龍山寺--板橋文化廣場",
-      "title_zh": "艋舺龍山寺--板橋文化廣場 - Lungshan艋舺龍山寺--板橋文化廣場 - lungshan.org.tw艋舺龍山寺--板橋文化廣場 - Lungshan艋舺龍山寺--板橋文化廣場 - Lungshan艋舺龍山寺--板橋文化廣場 - lungshan.org.tw艋舺龍山寺--板橋文化廣場 - lungshan.org.tw艋舺龍山寺--板橋文化廣場",
-      "country": "台湾",
-      "city": "",
-      "region": "港澳台",
-      "type": "法会科仪",
-      "event_date": "",
-      "deadline": "",
-      "summary_zh": "班別 J15 課程 道家道教經典研習 星期 五 時間 14:00-16:00 費用 場地清潔費1000元 講師 邱任鐸 老師 內容介紹 【課程介紹】 雖然道家誕生於兩千多年前，但其思想依然對現代社會有深遠的啟發。",
-      "source_name": "lungshan.org.tw",
-      "source_url": "https://www.lungshan.org.tw/lungshan/class-page.php?p=211",
-      "discovered_at": "2026-11-18",
-      "last_seen": "2026-11-27",
-      "expires_on": "2026-11-30",
-      "manual": false,
-      "score": 24,
-      "outbound": false,
-      "outbound_action": "",
       "low_barrier": false,
       "barrier_note": "",
       "community_entry": false,
