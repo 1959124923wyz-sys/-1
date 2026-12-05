@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "items": [
     {
       "id": "5c6d7e95cce425",
@@ -1769,31 +1769,6 @@
       "expires_on": "2026-12-31",
       "manual": false,
       "score": 21,
-      "outbound": true,
-      "outbound_action": "海外交流机会",
-      "low_barrier": false,
-      "barrier_note": "",
-      "community_entry": false,
-      "entry_note": ""
-    },
-    {
-      "id": "d31e4e400eee6a",
-      "title": "Workshops - The Mindfulness Center",
-      "title_zh": "研讨会 - 正念中心",
-      "country": "国际",
-      "city": "",
-      "region": "线上",
-      "type": "武术养生",
-      "event_date": "",
-      "deadline": "",
-      "summary_zh": "Zoom 直播 | 8 周（滚动入场，随时加入） 10 月 12 日星期一 - 2026 年 12 月 4 日星期五。 星期一（气功） 下午 6:30-7:30 星期二（气功） 中午 12:00-1:00 星期三（太极）…",
-      "source_name": "themindfulnesscenter.org",
-      "source_url": "https://www.themindfulnesscenter.org/workshops",
-      "discovered_at": "2026-11-23",
-      "last_seen": "2026-11-23",
-      "expires_on": "2026-12-04",
-      "manual": false,
-      "score": 6,
       "outbound": true,
       "outbound_action": "海外交流机会",
       "low_barrier": false,
