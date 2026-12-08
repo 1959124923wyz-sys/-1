@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-07T16:19:11+08:00",
+    "generated_at": "2026-12-08T18:56:38+08:00",
     "currency": "CNY",
     "default_area_sqm": 90,
     "price_basis": "community_reference_unit_price",
@@ -8,7 +8,7 @@
     "next_discovery_url": "https://sz.esf.fang.com/housing/__0_3_0_0_9_0_0_0/",
     "last_run_successes": 0,
     "discovery_added": 0,
-    "discovery_updated": 0,
+    "discovery_updated": 4,
     "last_run_failures": 3,
     "last_run_notes": [
       {
@@ -23,18 +23,18 @@
       },
       {
         "name": "Fang index",
-        "url": "https://sz.esf.fang.com/housing/__0_3_0_0_75_0_0_0/",
-        "error": "parser got only 3 priced residential rows on page 75; stopped"
+        "url": "https://sz.esf.fang.com/housing/__0_3_0_0_78_0_0_0/",
+        "error": "ReadTimeout: HTTPSConnectionPool(host='sz.esf.fang.com', port=443): Read timed out. (read timeout=22)"
       }
     ],
     "default_annual_savings": 100000,
-    "discovery_start_page": 75,
-    "discovery_pages_ok": 0,
-    "discovery_rows_seen": 0,
-    "discovery_unmatched": 0,
+    "discovery_start_page": 76,
+    "discovery_pages_ok": 2,
+    "discovery_rows_seen": 39,
+    "discovery_unmatched": 35,
     "coordinate_cache_size": 629,
-    "discovery_cursor_page": 76,
-    "last_run_stopped_reason": "parser got only 3 priced residential rows on page 75; stopped",
+    "discovery_cursor_page": 78,
+    "last_run_stopped_reason": "ReadTimeout: HTTPSConnectionPool(host='sz.esf.fang.com', port=443): Read timed out. (read timeout=22)",
     "discovery_sort_code": 3
   },
   "communities": [
@@ -1971,15 +1971,15 @@
       "address": "松岗107国道与沙江路交界处",
       "lat": 22.78111017175496,
       "lng": 113.83463981985317,
-      "unit_price": 32238,
-      "price_period": "2026-11-27",
+      "unit_price": 32293,
+      "price_period": "2026-12-08",
       "price_source": "房天下小区列表",
       "source_url": "https://sz.esf.fang.com/loupan/2811055456.htm",
       "property_type": "住宅",
       "newcode": "2811055456",
       "coord_source": "public historical Lianjia geocoded snapshot; coordinate cache only",
       "coord_quality": "historical-cache",
-      "last_success_at": "2026-11-27T16:36:20+08:00"
+      "last_success_at": "2026-12-08T18:56:38+08:00"
     },
     {
       "id": "fang-2810067882",
@@ -3357,15 +3357,15 @@
       "address": "嘉宾路2036号(南湖路与嘉宾路交汇处)",
       "lat": 22.543248800967405,
       "lng": 114.11535964271292,
-      "unit_price": 45068,
-      "price_period": "2026-11-27",
+      "unit_price": 44810,
+      "price_period": "2026-12-08",
       "price_source": "房天下小区列表",
       "source_url": "https://sz.esf.fang.com/loupan/2810171159.htm",
       "property_type": "住宅",
       "newcode": "2810171159",
       "coord_source": "public historical Lianjia geocoded snapshot; coordinate cache only",
       "coord_quality": "historical-cache",
-      "last_success_at": "2026-11-27T16:36:20+08:00"
+      "last_success_at": "2026-12-08T18:56:38+08:00"
     },
     {
       "id": "fang-2810397222",
@@ -3681,15 +3681,15 @@
       "address": "东湖街道东乐社区太安路167号",
       "lat": 22.573792322234603,
       "lng": 114.1323792738846,
-      "unit_price": 34314,
-      "price_period": "2026-11-27",
+      "unit_price": 34241,
+      "price_period": "2026-12-08",
       "price_source": "房天下小区列表",
       "source_url": "https://sz.esf.fang.com/loupan/2810264026.htm",
       "property_type": "住宅",
       "newcode": "2810264026",
       "coord_source": "public historical Lianjia geocoded snapshot; coordinate cache only",
       "coord_quality": "historical-cache",
-      "last_success_at": "2026-11-27T16:36:20+08:00"
+      "last_success_at": "2026-12-08T18:56:38+08:00"
     },
     {
       "id": "fang-2810015802",
@@ -5068,15 +5068,15 @@
       "address": "富民路88号",
       "lat": 22.740693401909116,
       "lng": 114.24036142183424,
-      "unit_price": 33201,
-      "price_period": "2026-11-27",
+      "unit_price": 33337,
+      "price_period": "2026-12-08",
       "price_source": "房天下小区列表",
       "source_url": "https://sz.esf.fang.com/loupan/2811131916.htm",
       "property_type": "住宅",
       "newcode": "2811131916",
       "coord_source": "public historical Lianjia geocoded snapshot; coordinate cache only",
       "coord_quality": "historical-cache",
-      "last_success_at": "2026-11-27T16:36:20+08:00"
+      "last_success_at": "2026-12-08T18:56:38+08:00"
     },
     {
       "id": "fang-2810135496",
