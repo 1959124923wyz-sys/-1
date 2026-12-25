@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-24T14:07:45+08:00",
+    "generated_at": "2026-12-25T14:02:02+08:00",
     "currency": "CNY",
     "default_area_sqm": 90,
     "price_basis": "community_reference_unit_price",
@@ -8,8 +8,8 @@
     "next_discovery_url": "https://sz.esf.fang.com/housing/__0_3_0_0_9_0_0_0/",
     "last_run_successes": 0,
     "discovery_added": 0,
-    "discovery_updated": 101,
-    "last_run_failures": 2,
+    "discovery_updated": 26,
+    "last_run_failures": 3,
     "last_run_notes": [
       {
         "name": "承翰半山海别墅",
@@ -20,16 +20,21 @@
         "name": "云栖西岸阁",
         "url": "https://sz.esf.fang.com/loupan/2810318422.htm",
         "error": "challenge/captcha detected; stopped"
+      },
+      {
+        "name": "Fang index",
+        "url": "https://sz.esf.fang.com/housing/__0_3_0_0_47_0_0_0/",
+        "error": "parser got only 0 priced residential rows on page 47; stopped"
       }
     ],
     "default_annual_savings": 100000,
-    "discovery_start_page": 12,
-    "discovery_pages_ok": 25,
-    "discovery_rows_seen": 459,
-    "discovery_unmatched": 358,
+    "discovery_start_page": 37,
+    "discovery_pages_ok": 10,
+    "discovery_rows_seen": 172,
+    "discovery_unmatched": 146,
     "coordinate_cache_size": 629,
-    "discovery_cursor_page": 37,
-    "last_run_stopped_reason": null,
+    "discovery_cursor_page": 47,
+    "last_run_stopped_reason": "parser got only 0 priced residential rows on page 47; stopped",
     "discovery_sort_code": 3
   },
   "communities": [
@@ -114,14 +119,14 @@
       "lat": 22.784708320192706,
       "lng": 113.90178149141667,
       "unit_price": 35513,
-      "price_period": "2026-12-14",
+      "price_period": "2026-12-25",
       "price_source": "房天下小区列表",
       "source_url": "https://sz.esf.fang.com/loupan/2810867072.htm",
       "property_type": "住宅",
       "newcode": "2810867072",
       "coord_source": "public historical Lianjia geocoded snapshot; coordinate cache only",
       "coord_quality": "historical-cache",
-      "last_success_at": "2026-12-14T22:08:49+08:00"
+      "last_success_at": "2026-12-25T14:02:02+08:00"
     },
     {
       "id": "fang-2811168282",
@@ -312,14 +317,14 @@
       "lat": 22.502448800008267,
       "lng": 113.88940786088672,
       "unit_price": 89219,
-      "price_period": "2026-12-16",
+      "price_period": "2026-12-25",
       "price_source": "房天下小区列表",
       "source_url": "https://sz.esf.fang.com/loupan/2810439342.htm",
       "property_type": "住宅",
       "newcode": "2810439342",
       "coord_source": "public historical Lianjia geocoded snapshot; coordinate cache only",
       "coord_quality": "historical-cache",
-      "last_success_at": "2026-12-16T03:33:42+08:00"
+      "last_success_at": "2026-12-25T14:02:02+08:00"
     },
     {
       "id": "fang-2810955544",
@@ -420,14 +425,14 @@
       "lat": 22.531206394870125,
       "lng": 113.90827466330785,
       "unit_price": 69523,
-      "price_period": "2026-12-14",
+      "price_period": "2026-12-25",
       "price_source": "房天下小区列表",
       "source_url": "https://sz.esf.fang.com/loupan/2810041693.htm",
       "property_type": "住宅",
       "newcode": "2810041693",
       "coord_source": "public historical Lianjia geocoded snapshot; coordinate cache only",
       "coord_quality": "historical-cache",
-      "last_success_at": "2026-12-14T22:08:49+08:00"
+      "last_success_at": "2026-12-25T14:02:02+08:00"
     },
     {
       "id": "fang-2810031073",
@@ -546,14 +551,14 @@
       "lat": 22.54341966221274,
       "lng": 113.96206885027412,
       "unit_price": 73164,
-      "price_period": "2026-12-16",
+      "price_period": "2026-12-25",
       "price_source": "房天下小区列表",
       "source_url": "https://sz.esf.fang.com/loupan/2810555190.htm",
       "property_type": "住宅",
       "newcode": "2810555190",
       "coord_source": "public historical Lianjia geocoded snapshot; coordinate cache only",
       "coord_quality": "historical-cache",
-      "last_success_at": "2026-12-16T03:33:42+08:00"
+      "last_success_at": "2026-12-25T14:02:02+08:00"
     },
     {
       "id": "fang-2810018379",
@@ -636,14 +641,14 @@
       "lat": 22.530687058588803,
       "lng": 113.91365890467732,
       "unit_price": 53003,
-      "price_period": "2026-12-14",
+      "price_period": "2026-12-25",
       "price_source": "房天下小区列表",
       "source_url": "https://sz.esf.fang.com/loupan/2810006458.htm",
       "property_type": "住宅",
       "newcode": "2810006458",
       "coord_source": "public historical Lianjia geocoded snapshot; coordinate cache only",
       "coord_quality": "historical-cache",
-      "last_success_at": "2026-12-14T22:08:49+08:00"
+      "last_success_at": "2026-12-25T14:02:02+08:00"
     },
     {
       "id": "fang-2810322546",
@@ -1303,14 +1308,14 @@
       "lat": 22.72751591653763,
       "lng": 114.35513007381236,
       "unit_price": 22693,
-      "price_period": "2026-12-16",
+      "price_period": "2026-12-25",
       "price_source": "房天下小区列表",
       "source_url": "https://sz.esf.fang.com/loupan/2810137972.htm",
       "property_type": "住宅",
       "newcode": "2810137972",
       "coord_source": "public historical Lianjia geocoded snapshot; coordinate cache only",
       "coord_quality": "historical-cache",
-      "last_success_at": "2026-12-16T03:33:42+08:00"
+      "last_success_at": "2026-12-25T14:02:02+08:00"
     },
     {
       "id": "fang-2810331346",
@@ -1357,14 +1362,14 @@
       "lat": 22.694485679120145,
       "lng": 114.34707206257126,
       "unit_price": 25270,
-      "price_period": "2026-12-16",
+      "price_period": "2026-12-25",
       "price_source": "房天下小区列表",
       "source_url": "https://sz.esf.fang.com/loupan/2810137762.htm",
       "property_type": "住宅",
       "newcode": "2810137762",
       "coord_source": "public historical Lianjia geocoded snapshot; coordinate cache only",
       "coord_quality": "historical-cache",
-      "last_success_at": "2026-12-16T03:33:42+08:00"
+      "last_success_at": "2026-12-25T14:02:02+08:00"
     },
     {
       "id": "fang-2810037917",
@@ -1465,14 +1470,14 @@
       "lat": 22.670077394044736,
       "lng": 114.3465143658152,
       "unit_price": 30911,
-      "price_period": "2026-12-14",
+      "price_period": "2026-12-25",
       "price_source": "房天下小区列表",
       "source_url": "https://sz.esf.fang.com/loupan/2811102414.htm",
       "property_type": "住宅",
       "newcode": "2811102414",
       "coord_source": "public historical Lianjia geocoded snapshot; coordinate cache only",
       "coord_quality": "historical-cache",
-      "last_success_at": "2026-12-14T22:08:49+08:00"
+      "last_success_at": "2026-12-25T14:02:02+08:00"
     },
     {
       "id": "fang-2810134966",
@@ -1519,14 +1524,14 @@
       "lat": 22.685800532155156,
       "lng": 114.33327910021525,
       "unit_price": 25925,
-      "price_period": "2026-12-14",
+      "price_period": "2026-12-25",
       "price_source": "房天下小区列表",
       "source_url": "https://sz.esf.fang.com/loupan/2810448342.htm",
       "property_type": "住宅",
       "newcode": "2810448342",
       "coord_source": "public historical Lianjia geocoded snapshot; coordinate cache only",
       "coord_quality": "historical-cache",
-      "last_success_at": "2026-12-14T22:08:49+08:00"
+      "last_success_at": "2026-12-25T14:02:02+08:00"
     },
     {
       "id": "fang-2810622544",
@@ -1661,14 +1666,14 @@
       "lat": 22.557232978586537,
       "lng": 113.88417530202513,
       "unit_price": 119263,
-      "price_period": "2026-12-14",
+      "price_period": "2026-12-25",
       "price_source": "房天下小区列表",
       "source_url": "https://sz.esf.fang.com/loupan/2810156028.htm",
       "property_type": "住宅",
       "newcode": "2810156028",
       "coord_source": "public historical Lianjia geocoded snapshot; coordinate cache only",
       "coord_quality": "historical-cache",
-      "last_success_at": "2026-12-14T22:08:49+08:00"
+      "last_success_at": "2026-12-25T14:02:02+08:00"
     },
     {
       "id": "fang-2810179742",
@@ -1841,14 +1846,14 @@
       "lat": 22.557622893894433,
       "lng": 113.8823518740308,
       "unit_price": 81467,
-      "price_period": "2026-12-14",
+      "price_period": "2026-12-25",
       "price_source": "房天下小区列表",
       "source_url": "https://sz.esf.fang.com/loupan/2810860964.htm",
       "property_type": "住宅",
       "newcode": "2810860964",
       "coord_source": "public historical Lianjia geocoded snapshot; coordinate cache only",
       "coord_quality": "historical-cache",
-      "last_success_at": "2026-12-14T22:08:49+08:00"
+      "last_success_at": "2026-12-25T14:02:02+08:00"
     },
     {
       "id": "fang-2810156026",
@@ -2039,14 +2044,14 @@
       "lat": 22.76478627986577,
       "lng": 113.85130710575535,
       "unit_price": 43573,
-      "price_period": "2026-12-16",
+      "price_period": "2026-12-25",
       "price_source": "房天下小区列表",
       "source_url": "https://sz.esf.fang.com/loupan/2811116062.htm",
       "property_type": "住宅",
       "newcode": "2811116062",
       "coord_source": "public historical Lianjia geocoded snapshot; coordinate cache only",
       "coord_quality": "historical-cache",
-      "last_success_at": "2026-12-16T03:33:42+08:00"
+      "last_success_at": "2026-12-25T14:02:02+08:00"
     },
     {
       "id": "fang-2810931848",
@@ -2183,14 +2188,14 @@
       "lat": 22.61278334923039,
       "lng": 113.85163158177505,
       "unit_price": 55712,
-      "price_period": "2026-12-16",
+      "price_period": "2026-12-25",
       "price_source": "房天下小区列表",
       "source_url": "https://sz.esf.fang.com/loupan/2810858774.htm",
       "property_type": "住宅",
       "newcode": "2810858774",
       "coord_source": "public historical Lianjia geocoded snapshot; coordinate cache only",
       "coord_quality": "historical-cache",
-      "last_success_at": "2026-12-16T03:33:42+08:00"
+      "last_success_at": "2026-12-25T14:02:02+08:00"
     },
     {
       "id": "fang-2810441262",
@@ -2327,14 +2332,14 @@
       "lat": 22.57725753743733,
       "lng": 113.85727985933123,
       "unit_price": 78826,
-      "price_period": "2026-12-16",
+      "price_period": "2026-12-25",
       "price_source": "房天下小区列表",
       "source_url": "https://sz.esf.fang.com/loupan/2810085662.htm",
       "property_type": "住宅",
       "newcode": "2810085662",
       "coord_source": "public historical Lianjia geocoded snapshot; coordinate cache only",
       "coord_quality": "historical-cache",
-      "last_success_at": "2026-12-16T03:33:42+08:00"
+      "last_success_at": "2026-12-25T14:02:02+08:00"
     },
     {
       "id": "fang-2811168238",
@@ -2597,14 +2602,14 @@
       "lat": 22.585217576483757,
       "lng": 113.85655172111468,
       "unit_price": 47493,
-      "price_period": "2026-12-16",
+      "price_period": "2026-12-25",
       "price_source": "房天下小区列表",
       "source_url": "https://sz.esf.fang.com/loupan/2810273142.htm",
       "property_type": "住宅",
       "newcode": "2810273142",
       "coord_source": "public historical Lianjia geocoded snapshot; coordinate cache only",
       "coord_quality": "historical-cache",
-      "last_success_at": "2026-12-16T03:33:42+08:00"
+      "last_success_at": "2026-12-25T14:02:02+08:00"
     },
     {
       "id": "fang-2811151090",
@@ -2633,14 +2638,14 @@
       "lat": 22.552742878871847,
       "lng": 114.09591516931131,
       "unit_price": 63532,
-      "price_period": "2026-12-14",
+      "price_period": "2026-12-25",
       "price_source": "房天下小区列表",
       "source_url": "https://sz.esf.fang.com/loupan/2810256304.htm",
       "property_type": "住宅",
       "newcode": "2810256304",
       "coord_source": "public historical Lianjia geocoded snapshot; coordinate cache only",
       "coord_quality": "historical-cache",
-      "last_success_at": "2026-12-14T22:08:49+08:00"
+      "last_success_at": "2026-12-25T14:02:02+08:00"
     },
     {
       "id": "fang-2810171791",
@@ -3011,14 +3016,14 @@
       "lat": 22.53870758976986,
       "lng": 114.06239425413,
       "unit_price": 49383,
-      "price_period": "2026-12-14",
+      "price_period": "2026-12-25",
       "price_source": "房天下小区列表",
       "source_url": "https://sz.esf.fang.com/loupan/2810004472.htm",
       "property_type": "住宅",
       "newcode": "2810004472",
       "coord_source": "public historical Lianjia geocoded snapshot; coordinate cache only",
       "coord_quality": "historical-cache",
-      "last_success_at": "2026-12-14T22:08:49+08:00"
+      "last_success_at": "2026-12-25T14:02:02+08:00"
     },
     {
       "id": "fang-2810028633",
@@ -3083,14 +3088,14 @@
       "lat": 22.543759034072785,
       "lng": 114.01076695676802,
       "unit_price": 82570,
-      "price_period": "2026-12-16",
+      "price_period": "2026-12-25",
       "price_source": "房天下小区列表",
       "source_url": "https://sz.esf.fang.com/loupan/2810259182.htm",
       "property_type": "住宅",
       "newcode": "2810259182",
       "coord_source": "public historical Lianjia geocoded snapshot; coordinate cache only",
       "coord_quality": "historical-cache",
-      "last_success_at": "2026-12-16T03:33:42+08:00"
+      "last_success_at": "2026-12-25T14:02:02+08:00"
     },
     {
       "id": "fang-2810033254",
@@ -4128,14 +4133,14 @@
       "lat": 22.69718597978821,
       "lng": 114.0369836197501,
       "unit_price": 37097,
-      "price_period": "2026-12-16",
+      "price_period": "2026-12-25",
       "price_source": "房天下小区列表",
       "source_url": "https://sz.esf.fang.com/loupan/2810931834.htm",
       "property_type": "住宅",
       "newcode": "2810931834",
       "coord_source": "public historical Lianjia geocoded snapshot; coordinate cache only",
       "coord_quality": "historical-cache",
-      "last_success_at": "2026-12-16T03:33:42+08:00"
+      "last_success_at": "2026-12-25T14:02:02+08:00"
     },
     {
       "id": "fang-2810270622",
@@ -4308,14 +4313,14 @@
       "lat": 22.635642451395096,
       "lng": 114.05301686839002,
       "unit_price": 57677,
-      "price_period": "2026-12-16",
+      "price_period": "2026-12-25",
       "price_source": "房天下小区列表",
       "source_url": "https://sz.esf.fang.com/loupan/2811168360.htm",
       "property_type": "住宅",
       "newcode": "2811168360",
       "coord_source": "public historical Lianjia geocoded snapshot; coordinate cache only",
       "coord_quality": "historical-cache",
-      "last_success_at": "2026-12-16T03:33:42+08:00"
+      "last_success_at": "2026-12-25T14:02:02+08:00"
     },
     {
       "id": "fang-2810931850",
@@ -4416,14 +4421,14 @@
       "lat": 22.628786800979462,
       "lng": 114.06330771160346,
       "unit_price": 58602,
-      "price_period": "2026-12-16",
+      "price_period": "2026-12-25",
       "price_source": "房天下小区列表",
       "source_url": "https://sz.esf.fang.com/loupan/2811183582.htm",
       "property_type": "住宅",
       "newcode": "2811183582",
       "coord_source": "public historical Lianjia geocoded snapshot; coordinate cache only",
       "coord_quality": "historical-cache",
-      "last_success_at": "2026-12-16T03:33:42+08:00"
+      "last_success_at": "2026-12-25T14:02:02+08:00"
     },
     {
       "id": "fang-2810135338",
@@ -4452,14 +4457,14 @@
       "lat": 22.59491854861458,
       "lng": 114.11157120105575,
       "unit_price": 39448,
-      "price_period": "2026-12-16",
+      "price_period": "2026-12-25",
       "price_source": "房天下小区列表",
       "source_url": "https://sz.esf.fang.com/loupan/2810159392.htm",
       "property_type": "住宅",
       "newcode": "2810159392",
       "coord_source": "public historical Lianjia geocoded snapshot; coordinate cache only",
       "coord_quality": "historical-cache",
-      "last_success_at": "2026-12-16T03:33:42+08:00"
+      "last_success_at": "2026-12-25T14:02:02+08:00"
     },
     {
       "id": "fang-2810004995",
@@ -4488,14 +4493,14 @@
       "lat": 22.60327017368736,
       "lng": 114.13060042278485,
       "unit_price": 44319,
-      "price_period": "2026-12-16",
+      "price_period": "2026-12-25",
       "price_source": "房天下小区列表",
       "source_url": "https://sz.esf.fang.com/loupan/2810070642.htm",
       "property_type": "住宅",
       "newcode": "2810070642",
       "coord_source": "public historical Lianjia geocoded snapshot; coordinate cache only",
       "coord_quality": "historical-cache",
-      "last_success_at": "2026-12-16T03:33:42+08:00"
+      "last_success_at": "2026-12-25T14:02:02+08:00"
     },
     {
       "id": "fang-2810083186",
@@ -4848,14 +4853,14 @@
       "lat": 22.68529613968092,
       "lng": 114.2566036168596,
       "unit_price": 26625,
-      "price_period": "2026-12-14",
+      "price_period": "2026-12-25",
       "price_source": "房天下小区列表",
       "source_url": "https://sz.esf.fang.com/loupan/2811019192.htm",
       "property_type": "住宅",
       "newcode": "2811019192",
       "coord_source": "public historical Lianjia geocoded snapshot; coordinate cache only",
       "coord_quality": "historical-cache",
-      "last_success_at": "2026-12-14T22:08:49+08:00"
+      "last_success_at": "2026-12-25T14:02:02+08:00"
     },
     {
       "id": "fang-2811186096",
@@ -5028,14 +5033,14 @@
       "lat": 22.737778651861834,
       "lng": 114.24585643538451,
       "unit_price": 40707,
-      "price_period": "2026-12-16",
+      "price_period": "2026-12-25",
       "price_source": "房天下小区列表",
       "source_url": "https://sz.esf.fang.com/loupan/2811058954.htm",
       "property_type": "住宅",
       "newcode": "2811058954",
       "coord_source": "public historical Lianjia geocoded snapshot; coordinate cache only",
       "coord_quality": "historical-cache",
-      "last_success_at": "2026-12-16T03:33:42+08:00"
+      "last_success_at": "2026-12-25T14:02:02+08:00"
     },
     {
       "id": "fang-2810607588",
@@ -5280,14 +5285,14 @@
       "lat": 22.737212519157247,
       "lng": 114.24090707979505,
       "unit_price": 40467,
-      "price_period": "2026-12-14",
+      "price_period": "2026-12-25",
       "price_source": "房天下小区列表",
       "source_url": "https://sz.esf.fang.com/loupan/2810468302.htm",
       "property_type": "住宅",
       "newcode": "2810468302",
       "coord_source": "public historical Lianjia geocoded snapshot; coordinate cache only",
       "coord_quality": "historical-cache",
-      "last_success_at": "2026-12-14T22:08:49+08:00"
+      "last_success_at": "2026-12-25T14:02:02+08:00"
     }
   ]
 }
