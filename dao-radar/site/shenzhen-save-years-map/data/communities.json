@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-27T13:47:33+08:00",
+    "generated_at": "2026-12-28T14:38:18+08:00",
     "currency": "CNY",
     "default_area_sqm": 90,
     "price_basis": "community_reference_unit_price",
@@ -8,7 +8,7 @@
     "next_discovery_url": "https://sz.esf.fang.com/housing/__0_3_0_0_9_0_0_0/",
     "last_run_successes": 0,
     "discovery_added": 0,
-    "discovery_updated": 5,
+    "discovery_updated": 0,
     "last_run_failures": 3,
     "last_run_notes": [
       {
@@ -23,18 +23,18 @@
       },
       {
         "name": "Fang index",
-        "url": "https://sz.esf.fang.com/housing/__0_3_0_0_74_0_0_0/",
-        "error": "ReadTimeout: HTTPSConnectionPool(host='sz.esf.fang.com', port=443): Read timed out. (read timeout=22)"
+        "url": "https://sz.esf.fang.com/housing/__0_3_0_0_75_0_0_0/",
+        "error": "parser got only 3 priced residential rows on page 75; stopped"
       }
     ],
     "default_annual_savings": 100000,
-    "discovery_start_page": 72,
-    "discovery_pages_ok": 2,
-    "discovery_rows_seen": 40,
-    "discovery_unmatched": 35,
+    "discovery_start_page": 74,
+    "discovery_pages_ok": 1,
+    "discovery_rows_seen": 20,
+    "discovery_unmatched": 20,
     "coordinate_cache_size": 629,
-    "discovery_cursor_page": 74,
-    "last_run_stopped_reason": "ReadTimeout: HTTPSConnectionPool(host='sz.esf.fang.com', port=443): Read timed out. (read timeout=22)",
+    "discovery_cursor_page": 75,
+    "last_run_stopped_reason": "parser got only 3 priced residential rows on page 75; stopped",
     "discovery_sort_code": 3
   },
   "communities": [
